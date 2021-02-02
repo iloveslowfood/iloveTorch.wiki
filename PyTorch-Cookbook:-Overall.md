@@ -1,4 +1,4 @@
-Welcome to the iloveTorch wiki!
+# PyTorch 프레임워크의 전반적 구조
 
 - `torch`: 메인 네임스페이스. `Tensor` 등 다양한 수학 함수를 포함. NumPy와 유사한 방식으로 작동.
 - `torch.Autograd`: 자동 미분 도구를 지원하는 모듈. 자동미분을 on/off하는 `enable_grad`, `no_grad` 등 지원
